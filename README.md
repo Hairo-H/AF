@@ -390,3 +390,6 @@ DSH 侧的压缩/计量/作业事实记录在 kit-only 的 `DSH-RUNTIME.md`。
   宪法 §3c 的交接索引列数（5）与 `check-handoff.mjs`（6）对齐；`AGENTS.md` §5.13 补上命令前缀。
 - **`ai-check.mjs` 的 deny 改用宿主真正认的 JSON**（exit 2 在本宿主会被压成 1，等于没拦），并降级为可选 hook；
   它的职务现在由 G8 预算门接手。
+=======
+# AF
+AI-Flow
